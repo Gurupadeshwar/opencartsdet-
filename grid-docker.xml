@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+
+<suite name="Suite" thread-count="5">
+	
+  <listeners>
+	  <listener class-name="utilities.ExtentReportManager" />
+  </listeners>
+  
+   
+  
+  <test name="Windows-Chrome">
+    <parameter name="os" value="windows"/>
+    <parameter name="browser" value="chrome"/>
+     
+    <classes>
+           <class name="testCases.TC001_AccountRegistrationTest"/> 
+     		<class name="testCases.TC002_LoginTest"/> 
+    </classes>
+  </test> 
+  
+ 
+
+  <test name="Windows-edge">
+    <parameter name="os" value="windows"/>
+    <parameter name="browser" value="edge"/>
+     
+    <classes>
+            <class name="testCases.TC001_AccountRegistrationTest"/> 
+    		 <class name="testCases.TC002_LoginTest"/> 
+    </classes>
+  </test>
+ 
+  
+</suite> <!-- Suite -->
