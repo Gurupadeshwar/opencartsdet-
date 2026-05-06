@@ -9,7 +9,7 @@ import testBase.BaseClass;
 
 public class TC001_AccountRegistrationTest extends BaseClass {
 	
-	@Test(groups= {"Regression","Master"})
+	@Test(groups= {"Functional","Smoke","Master"})
 	public void verify_account_registration() {
 		
 	logger.info("****Starting TC001_AccountRegistrationTest*****");

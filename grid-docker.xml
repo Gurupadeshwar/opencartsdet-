@@ -11,18 +11,20 @@
    
   
   <test name="Windows-Chrome">
-    <parameter name="os" value="windows"/>
+    <parameter name="os" value="linux"/>
     <parameter name="browser" value="chrome"/>
      
     <classes>
-           <class name="testCases.TC001_AccountRegistrationTest"/> 
-     		<class name="testCases.TC002_LoginTest"/> 
+      <class name="testCases.TC001_AccountRegistrationTest"/>
+      <class name="testCases.TC002_LoginTest"/>
+      <class name="testCases.TC003_Search_Product_Test"/>
+      <class name="testCases.TC004_AddTheProduct_toCartTest"/>
     </classes>
   </test> 
   
  
 
-  <test name="Windows-edge">
+ <!-- <test name="Windows-edge">
     <parameter name="os" value="windows"/>
     <parameter name="browser" value="edge"/>
      
@@ -30,7 +32,7 @@
             <class name="testCases.TC001_AccountRegistrationTest"/> 
     		 <class name="testCases.TC002_LoginTest"/> 
     </classes>
-  </test>
+  </test>-->
  
   
 </suite> <!-- Suite -->

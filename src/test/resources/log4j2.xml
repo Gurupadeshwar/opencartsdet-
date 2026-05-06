@@ -25,7 +25,7 @@
 
   <Loggers>
     <!-- Root logger references the console and rolling appenders -->
-    <Root level="Info">
+    <Root level="Info"><!-- Here we can mention multiple log levels-->
       <!--<AppenderRef ref="Console"/> -->
       <AppenderRef ref="File"/>
     </Root>

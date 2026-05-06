@@ -1,2 +1,2 @@
-cd C:\Users\GURU\eclipse-workspace\opencartsdet
+cd C:\LOCAL DISK D\Java itellij projects\opencartsdet-
 mvn test

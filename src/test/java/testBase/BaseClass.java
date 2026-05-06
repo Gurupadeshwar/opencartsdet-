@@ -35,7 +35,7 @@ public class BaseClass {
 	public Logger logger;//log4j
 	public Properties p;
 	
-	@BeforeClass(groups= {"Sanity","Regression","Master"})
+	@BeforeClass(groups= {"Smoke","Regression","Master"})
 	@Parameters({"os","browser"})
 	public void setup(String os,String br) throws IOException {
 		
